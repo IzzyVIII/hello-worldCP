@@ -1,1 +1,19 @@
 Important Commands:
+
+git init - make a new local repo
+
+git status - get feedback on the current state of your repo
+
+git add <filename> - add a specific file to git for staging
+
+git add . - add files to git for staging
+
+git commit -m '<message>' - commit staged files as a discrete unit of 'work' that git tracks
+
+git log - print the commit history
+
+git checkout -b <branchname> - create a new branch with the given name
+
+git checkout <branchname> - switch to the branch with the given name
+
+git merge <branchname> - merge the latest changes from the branch with the given name into the branch you are currently on
