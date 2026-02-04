@@ -1,0 +1,12 @@
+(This is my new commit for this assignment)
+
+Part 2: Link your local Git repo to your Github repo
+In the page you opened copy the repo url in the Quick Setup section. For me this looks like https://github.com/AloofBuddha/hello-world.git
+
+Use git remote ... to associate the url with your local git repo
+
+use git push ... to push the branch main to your new remote Github repo (origin)
+
+Make a new commit and push that as well.
+
+Confirm the changes are reflected on the Github page representing your repo.
